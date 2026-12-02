@@ -3,6 +3,14 @@
 Each entry records what changed and the date the official source was re-checked.
 A figure never changes without its `checked_date` changing with it.
 
+## 2026-12-03 — Weekly re-collection (CISA KEV snapshot 1796 → 1810)
+
+Weekly re-collection against the official sources. `cisa_kev.json` is a **point-in-time snapshot of a live feed**,
+so its count moves with each official release — always cite it with its `checked_date`.
+- `cisa_kev.json`: **1810** entries (was 1796). Catalog version `2026.11.30`, date released 2026-11-30. Fourteen entries added this cycle, none removed, no due-date changes.
+- `cisa_kev_ops_relevant.json`: ops-vendor subset **367** entries (unchanged) — this cycle's additions were from other vendors, so the high-frequency security-vendor subset is stable.
+- Other files re-collected this run, counts stable: 28 RFC / 48 common ports (reference aid) / 18+18 special IP ranges / 96 protocol numbers / 1435 TLDs.
+
 ## 2026-11-26 — Weekly re-collection (CISA KEV snapshot 1790 → 1796; TLD 1436 → 1435)
 
 Weekly re-collection against the official sources. `cisa_kev.json` is a **point-in-time snapshot of a live feed**,
