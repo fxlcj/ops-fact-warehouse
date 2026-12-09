@@ -3,6 +3,16 @@
 Each entry records what changed and the date the official source was re-checked.
 A figure never changes without its `checked_date` changing with it.
 
+## 2026-12-10 — Weekly re-collection (CISA KEV snapshot 1810 → 1819; RFC status normalized)
+
+Weekly re-collection against the official sources. `cisa_kev.json` is a **point-in-time snapshot of a live feed**,
+so its count moves with each official release — always cite it with its `checked_date`.
+- `cisa_kev.json`: **1819** entries (was 1810). Catalog version `2026.12.09`, date released 2026-12-09. Nine entries added this cycle, none removed, no due-date changes. New additions include Cisco Secure Email Gateway (CVE-2026-131530), Microsoft Azure API Management / .NET Framework / Exchange Server, F5 BIG-IP APM and F5 AI Guardrails, Ping Identity PingIDM (x2) and Acronis Backup.
+- `cisa_kev_ops_relevant.json`: ops-vendor subset **370** entries (was 367); the three additions are CVE-2026-131530 (Cisco Secure Email Gateway), CVE-2026-144435 and CVE-2026-145717 (both F5).
+- `rfc_facts.json`: count stable at 28, but `status` values were normalized against rfc-editor.org official headers and `obsoletes` / `obsoleted_by` cross-references were added (a prior collection had let trailing vendor/date text bleed into the status field).
+- `iana_ip_special.json`: IPv4 special ranges **18 → 17** — IANA removed `192.0.0.8/32` (IPv4 dummy address) from the registry. IPv6 unchanged at 18.
+- Other files re-collected this run, counts stable: 48 common ports (reference aid) / 96 protocol numbers / 1435 TLDs.
+
 ## 2026-12-03 — Weekly re-collection (CISA KEV snapshot 1796 → 1810)
 
 Weekly re-collection against the official sources. `cisa_kev.json` is a **point-in-time snapshot of a live feed**,
